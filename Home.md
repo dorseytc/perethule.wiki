@@ -3,3 +3,6 @@ Welcome to the Perethule wiki!  Necessary information for at least one campaign 
 Pronounced:  Pair-a-thoo-lee
 
 [For Players](https://github.com/dorseytc/perethule/wiki/For-Players)
+ - high level guidelines
+
+[Lore]
