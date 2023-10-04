@@ -7,6 +7,8 @@ You are not in the Forgotten Realms.  You're not in Eberron.  No one has heard o
 
 ## The World is Galendria
 
+- [Tafanyan Empire]
+
 
 ## The Adventure is Perethule
 - You'll understand more about that as we progress.  
