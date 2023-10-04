@@ -6,4 +6,4 @@
 
 # Have a backup plan
 
-Prepare more than one character in case things don't work out.  See also, ["The DM is not trying to kill me, but..."]
+Prepare more than one character in case things don't work out.  See also, ["The DM is not trying to kill me, but..."](https://github.com/dorseytc/perethule/wiki/The-DM-is-not-trying-to-kill-me)
