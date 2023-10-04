@@ -27,4 +27,4 @@ Let me know, please.  Speak to me directly, send me a message via discord or Fac
 
 ## Have Fun
 
-That's why we're here.  
+That's why we play.
