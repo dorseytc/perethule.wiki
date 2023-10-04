@@ -10,7 +10,7 @@ Be ready with another character concept in case things don't work out.  See also
 
 # Character Creation
 
-Your character will start at level 1.  You will start with the money and equipment allowed in the Player's Handbook.  If it's not on your character sheet, your character doesn't have it. 
+Your character will start at level 1, with the money and equipment allowed in the Player's Handbook.  
 
 Use the starting array of ability scores:  15, 14, 13, 12, 10, 8.  
 
