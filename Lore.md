@@ -7,8 +7,9 @@ You are not in the Forgotten Realms.  You're not in Eberron.  No one has heard o
 
 ## The World is Galendria
 
-### [Tafanyan Empire](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire)
-The southern continent of Tareconya is home to present day Tafanya.  It's also home to the Tereconyan States, the seven former prefectures of the Tafanyan Empire.  
+### Tafanyan Empire
+
+The southern continent of Tareconya is home to present day Tafanya.  It's also home to the Tereconyan States, the seven former prefectures of the [Tafanyan Empire](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire)
 
 
 ## The Adventure is Perethule
