@@ -1,3 +1,6 @@
+`The Dungeon Master is not trying to kill me.  But I still might die.  `
+
+
 # Expectations
 
 ## What to expect in this campaign
@@ -20,6 +23,3 @@ The adventure is written for the player who would generally agree with the follo
 
 
 
-## Repeat after me:
-
-The Dungeon Master is not trying to kill me.  But I still might die.  
