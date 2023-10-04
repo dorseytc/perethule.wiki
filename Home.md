@@ -5,4 +5,4 @@ Pronounced:  Pair-a-thoo-lee
 [For Players](https://github.com/dorseytc/perethule/wiki/For-Players)
  - high level guidelines
 
-[Lore]
+[Lore](https://github.com/dorseytc/perethule/wiki/Lore)
