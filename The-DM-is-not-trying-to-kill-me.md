@@ -1,8 +1,6 @@
 `The Dungeon Master is not trying to kill me.  But I still might die.  `
 
 
-# Expectations
-
 ## What to expect in this campaign
 
 Perethule is a home-brewed campaign written for 5th edition, but with a classic D&D feel.  
