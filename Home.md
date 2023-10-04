@@ -5,7 +5,8 @@ Pronounced:  Pair-a-thoo-lee
 [For Players](https://github.com/dorseytc/perethule/wiki/For-Players)
  - high level guidelines
 
-[Character Building]
+[Character Creation](https://github.com/dorseytc/perethule/wiki/Characters)
+- source books, races, alignments, etc.
 
 [Lore](https://github.com/dorseytc/perethule/wiki/Lore)
  - information about the world
