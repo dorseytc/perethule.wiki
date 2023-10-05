@@ -18,6 +18,9 @@ Throughout the 4th and 5th centuries, orc, goblin and hobgoblin migrations and i
 
 Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hobgoblin marauders and re-establish Tafanya in TA 451.  
 
+Thereafter, the Tafanyan Empire ceased to exist in the technical sense.  (Tafanyans might, out of pride, argue that the Empire has "evolved".)  Tafanya is now a member of the SST, the Sovereign States  Of Tereconya, along with the now independent Seven Prefectures. The alliance may resemble the old empire in composition, but since the Seven Prefectures have gained their independence, they are no longer subservient to the Emperor and no longer a part of any Empire.  
+
+
 ## Tafanya (Nation)
 
 ### Tafanyora (Capital City)
