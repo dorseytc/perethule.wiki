@@ -1,8 +1,8 @@
 ## Founding Tafanya
 
-The Third Age, henceforth abbreviated TA, began with the founding of the city of Tafanya. This is considered the birthplace of democracy. The early settlers established a democratic republic form of government. A Senate made laws. A Prefect served as leader. A court system was established. Tafanya flourished, and expanded its borders. Eventually Tafanya subjugated its neighbors, signing treaties with them, adding them to its growing alliance of regional states.
+The Third Age, henceforth abbreviated TA, began with the founding of the city of Tafanya. This is considered the birthplace of democracy. The early settlers established a democratic republic form of government. A Senate made laws. A Prefect served as leader. A court system was established. Tafanya flourished, and expanded its borders. Eventually Tafanya subjugated its neighbors, adding them to its growing alliance of regional states.
 
-For nearly 400 years Tafanya grew in economic and military power.  Treaties Of Commerce were signed with the neighboring Tereconyan States, and a period of peace and prosperity were enjoyed by the southern nations.  
+For nearly 400 years Tafanya grew in economic and military power.  As Tafanya grew in economic might, the Tereconyan Treaties Of Commerce were signed with the neighboring states, and a period of peace and prosperity were enjoyed by the southern nations.  
 
 ## Empire Rises
 
