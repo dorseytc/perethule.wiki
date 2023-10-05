@@ -20,5 +20,30 @@ Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hob
 
 The seven neighboring Tereconyan states, which became the Seven Prefectures of the Tafanyan Empire, are:
 
-- Durinholt - Home of the Hill Dwarves.  A nation built into the rolling hills and mountains, known for its agricultural prowess and extensive underground settlements.
+## Durinholt 
 
+Home of the Hill Dwarves.  A nation built into the rolling hills and mountains, known for its agricultural prowess and extensive underground settlements.
+
+## Stonehelm
+
+Home of the Mountain Dwarves.  A mountainous realm renowned for its expert miners and masterful blacksmiths.
+
+## Elarya
+
+Home of the High Elves.  A majestic and ancient kingdom known for its grand cities, magical academies, and graceful architecture.
+
+## Sylvanwood
+
+Home of the Wood Elves.  A vast and enchanted forest nation, home to reclusive and nature-loving elves.
+
+## Brightonshire
+
+Home of the Lightfoot Halflings.  A pastoral and idyllic land where halflings enjoy the simple life.
+
+## Aleheartshire
+
+Home of the Stout Halflings.  A rugged realm known for its robust ales, hearty cuisine, and a population characterized by resilience in the face of adversity.
+
+##  Glimmerwood 
+
+Home of the forest gnomes.  A mystical and secretive forest nation inhabited by clever and inventive gnomes who harmonize with the natural world.  
