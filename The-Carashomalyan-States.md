@@ -23,7 +23,7 @@ Luxoria is a city nestled in the heart of the desert, surrounded by sand dunes. 
 
 Khemarise is a vital gateway city that controls access to the important Spice Road, which traverses an important passage through the Scaraborn mountains.  Caravans to northern nations originate in Khemarise.  
 
-## Eklimar
+# Eklimar
 
 Eklimar's eastern region consists of vast marshlands.  To the west, the Rubakahl Desert dominates. Southern Eklimar features rugged mountain ranges, including the Scaraborn Mountains, offering a contrast to the flat plains further north. 
 
@@ -46,7 +46,7 @@ Mossulith is a northern city known for its historical sites and ancient architec
 Erbynor is the capital of one of Khalidar Province. It's known for its cultural diversity, and a prominent citadel.
 
 
-## Firuzad
+# Firuzad
 
 Firuzad boasts a diverse geography. The Scaraborn Mountains form its southern border.  North of that,  lush plateaus teem with greenery. To the north, vast deserts stretch under the blazing sun, while the southeast reveals a picturesque coastline along the Daryan Sea. Throughout Firuzad, ancient cities and towering citadels are buried and hidden.  Natural springs with mystical qualities dot the landscape, serving as pilgrimage sites. 
 
