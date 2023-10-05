@@ -1,6 +1,6 @@
 Welcome to the Perethule home page!  Necessary information for at least one campaign in the homebrew setting of Perethule.
 
-`Pronounced:  Pair-a-thoo-lee`
+`Pronounced:  PAIR-a-THOO-lee`
 
 [Player Info](https://github.com/dorseytc/perethule/wiki/The-DM-is-not-trying-to-kill-me)
  - high level guidelines
