@@ -26,7 +26,7 @@ Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hob
 
 ## The SST
 
-Thereafter, the Tafanyan Empire ceased to exist in the technical sense. (Tafanyans might, out of pride, argue that the Empire has "evolved".) Tafanya is now a member of the SST, the Sovereign States Of Tereconya, along with the now independent Seven Prefectures. The alliance may resemble the old empire in composition, but since the Seven Prefectures have gained their independence, they are no longer subservient to the Emperor and no longer a part of any Empire.
+Thereafter, the Tafanyan Empire ceased to exist in the technical sense. (Tafanyans might, out of pride, argue that the Empire has "evolved".) In TA 1033, Tafanya joined the SST, the Sovereign States Of Tereconya, along with the now independent Seven Prefectures. The alliance may resemble the old empire in composition, but since the Seven Prefectures have gained their independence, they are no longer subservient to the Emperor and no longer a part of any Empire.
 
 The Sovereign States Of Tereconya still exist to this day.  
 
