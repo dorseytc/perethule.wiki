@@ -58,9 +58,37 @@ Gemdelve is a subterranean city built deep within the Ironspine Mountains. It is
 
 Home of the High Elves.  A majestic and ancient kingdom known for its grand cities, magical academies, and graceful architecture.
 
+The four key municipalities in Elarya are:
+
+### Ardelum
+
+The capital of Elarya, where the King or Queen resides and the royal government is centralized. It is known for its political power and opulent architecture.
+
+### Valoria
+
+A fortress city that plays a pivotal role in Elarya's military strength,  renowned for its well-trained military forces.
+
+### Aurelia
+
+The bustling commercial hub of Elarya, where trade caravans from across the kingdom and beyond converge to exchange goods and culture. It boasts bustling markets, trade guilds, and merchant houses, making it a thriving economic center.
+
+### Caelumore
+
+A city of academic significance within Elarya, home to the prestigious Astralarium Academy, and to the world-famous Eidolore Library.  Caelumore is a center of learning where scholars, mages, and philosophers gather to study and share knowledge. It is known for its contributions to arts, sciences, and arcane research, making it a beacon of intellectual excellence.
+
 ## Sylvanwood
 
 Home of the Wood Elves.  A vast and enchanted forest nation, home to reclusive and nature-loving elves.
+
+Two main elvish settlements in Sylvanwood are:
+
+### Verdelight 
+
+Verdelight is the political heart of Sylvanwood, where the leadership of the Wood Elves resides. It is a city nestled within the heart of the Feywood Forest, known for its majestic treehouses and harmonious coexistence with nature.
+
+### Silvershade
+
+Silvershade is the bustling commercial center of Sylvanwood, where traders and merchants from various woodland communities gather to exchange goods and crafts. The city is renowned for its vibrant markets and artisanal products crafted from the natural resources of the forest.
 
 ## Brightonshire
 
