@@ -7,7 +7,8 @@ You are not in the Forgotten Realms.  You're not in Eberron.  No one has heard o
 
 ## The World is Galendria
 
-The continents are 
+The southern continent is Tereconya, and is home to the Tarafanya, and the Seven Prefectures.  
+The northern continent is 
 
 ### Tafanyan Empire
 
