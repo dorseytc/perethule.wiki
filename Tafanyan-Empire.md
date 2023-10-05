@@ -1,4 +1,4 @@
-# A Little Bit Of History
+## A Little Bit Of History
 
 ___ a brief synopsis ___
 
