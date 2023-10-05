@@ -4,7 +4,7 @@ The Third Age, henceforth abbreviated TA, began with the founding of the city of
 
 For nearly 400 years Tafanya grew in economic and military power.  Treaties Of Commerce were signed with the neighboring Tereconyan States, and a period of peace and prosperity were enjoyed by the southern nations.  
 
-## Empire
+## Empire Rises
 
 In TA 375, facing existential threat from marauding orc and hobgoblin hordes, Prefect Malinya established a military presence in Tafanya's neighbor states, in order to provide protection to its economic interests in those states. Fearing the barbaric threats from outside, and wishing to preserve peace and prosperity to which they had grown accustomed, the governments of these neighbor states ratified the Articles Of Alliance. This is widely considered to be the foundation of the Tafanyan Empire, with Prefect Malinya assuming the title of Emperor.
 
@@ -16,7 +16,7 @@ Simultaneously, the Tafanyan military, once a dominant force, began to encounter
 
 The political stability of the Tafanyan Empire also eroded during this time. Weak and ineffective emperors frequently rose to power, often facing challenges from rival claimants and civil wars. This internal strife weakened the central authority and hindered the empire's ability to respond effectively to external threats.
 
-## The Fall Of Tafanya
+## Empire Falls
 
 In TA 885, Emperor Domertyo implemented a significant reform by redistricting the Tafanyan Empire. It was divided into a capital district, Tafanya, and seven prefectures roughly corresponding to the original member nations of high elves, wood elves, gnomes, hill dwarves, mountain dwarves, lightfoot halflings and stout halflings. While the capital district continued to thrive, the Seven Prefectures faced greater difficulties, rising nationalism, and a growing resentment toward the ruling Tafanyans.
 
