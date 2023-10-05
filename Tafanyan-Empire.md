@@ -20,84 +20,84 @@ Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hob
 
 The seven neighboring Tereconyan states, which became the Seven Prefectures of the Tafanyan Empire, are:
 
-## Durinholt 
+## Durinholt (Prefecture) 
 
 Home of the Hill Dwarves.  A nation built into the rolling hills and mountains, known for its agricultural prowess and extensive underground settlements.
 
 The three principle cities in Durinholt are:
 
-### Ironhold 
+### Ironhold (City)
 
 Ironhold is the bustling capital city of Durinholt, nestled deep within the rolling hills. It is known for its impressive forges and blacksmiths who produce some of the finest weapons and armor in the land. The city is also the political and cultural heart of the nation, with a grand dwarven palace at its center.
 
-### Stonefast
+### Stonefast (City)
 
 Stonefast is a fortified town situated at the border of Durinholt, guarding against external threats. It is strategically located near a mountain pass and serves as a crucial defense point for the nation. The town's stout walls and skilled defenders make it a key military stronghold.
 
-### Goldvein
+### Goldvein (City)
 
 Goldvein is a prosperous mining town nestled in the foothills of the Ironspine Mountains of Durinholt. It is renowned for its rich veins of precious metals, particularly gold and silver. Miners and prospectors from far and wide travel to Goldvein in search of fortune, making it a bustling center of commerce and trade.
 
-## Stonehelm Dominion
+## Stonehelm Dominion (Prefecture)
 
 Home of the Mountain Dwarves.  A mountainous realm renowned for its expert miners and masterful blacksmiths.
 
-### Stonehelm
+### Stonehelm (City)
 
 Stonehelm is the capital city of the Stonehelm Dominion, known for its impressive stone fortifications, grand citadel, and the seat of power for the realm.
 
-### Forgehold
+### Forgehold (City)
 
 Forgehold is a major industrial city renowned for its masterful blacksmiths, foundries, and workshops. It is where the finest weapons, armor, and tools are crafted, playing a crucial role in supplying the Dominion's military and trade.
 
-### Gemdelve 
+### Gemdelve (City)
 
 Gemdelve is a subterranean city built deep within the Ironspine Mountains. It is known for its rich deposits of precious gemstones and minerals, and it serves as a hub for mining and gemcutting within the dominion.
 
-## Elarya
+## Elarya (Prefecture)
 
 Home of the High Elves.  A majestic and ancient kingdom known for its grand cities, magical academies, and graceful architecture.
 
 The four key municipalities in Elarya are:
 
-### Ardelum
+### Ardelum (City)
 
 The capital of Elarya, where the King or Queen resides and the royal government is centralized. It is known for its political power and opulent architecture.
 
-### Valoria
+### Valoria (City)
 
 A fortress city that plays a pivotal role in Elarya's military strength,  renowned for its well-trained military forces.
 
-### Aurelia
+### Aurelia (City)
 
 The bustling commercial hub of Elarya, where trade caravans from across the kingdom and beyond converge to exchange goods and culture. It boasts bustling markets, trade guilds, and merchant houses, making it a thriving economic center.
 
-### Caelumore
+### Caelumore (City)
 
 A city of academic significance within Elarya, home to the prestigious Astralarium Academy, and to the world-famous Eidolore Library.  Caelumore is a center of learning where scholars, mages, and philosophers gather to study and share knowledge. It is known for its contributions to arts, sciences, and arcane research, making it a beacon of intellectual excellence.
 
-## Sylvanwood
+## Sylvanwood (Prefecture)
 
 Home of the Wood Elves.  A vast and enchanted forest nation, home to reclusive and nature-loving elves.
 
 Two main elvish settlements in Sylvanwood are:
 
-### Verdelight 
+### Verdelight (City)
 
 Verdelight is the political heart of Sylvanwood, where the leadership of the Wood Elves resides. It is a city nestled within the heart of the Feywood Forest, known for its majestic treehouses and harmonious coexistence with nature.
 
-### Silvershade
+### Silvershade (City)
 
 Silvershade is the bustling commercial center of Sylvanwood, where traders and merchants from various woodland communities gather to exchange goods and crafts. The city is renowned for its vibrant markets and artisanal products crafted from the natural resources of the forest.
 
-## Brightonshire
+## Brightonshire (Prefecture)
 
 Home of the Lightfoot Halflings.  A pastoral and idyllic land where halflings enjoy the simple life.
 
-## Aleheartshire
+## Aleheartshire (Prefecture)
 
 Home of the Stout Halflings.  A rugged realm known for its robust ales, hearty cuisine, and a population characterized by resilience in the face of adversity.
 
-##  Glimmerwood 
+##  Glimmerwood (Prefecture)
 
 Home of the forest gnomes.  A mystical and secretive forest nation inhabited by clever and inventive gnomes who harmonize with the natural world.  
