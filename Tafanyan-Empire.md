@@ -1,3 +1,9 @@
+# A Little Bit Of History
+
+The Third Age, henceforth abbreviated TA, began with the founding of the city of Tafanya.  This is considered the birthplace of democracy.  The early settlers established a democratic republic form of government.  A Senate made laws.  A Prefect served as leader.  A court system was established.  Tafanya flourished, and expanded its borders.  Eventually Tafanya subjugated its neighbors, signing treaties with them, adding them to its growing alliance of regional states.  In TA 75, facing existential threat from marauding orc and hobgoblin hordes, Prefect Malinya established a military presence in Tafanya's neighbor states, in order to provide protection to its economic interests in those states.  The following year, the governments of these neighbor states ratified joining with Tafanya.  This is widely considered to be the foundation of the Tafanyan Empire, with Prefect Malinya assuming the title of Emperor. 
+
+Throughout the 1st and 2nd century, the Tafanyan Empire expanded its borders, and lined its coffers.  It was an era of peace and prosperity.  
+
 In the 3rd century TA, the Tafanyan Empire faced a series of economic challenges. Heavy taxation, rampant inflation, and a reliance on slave labor strained the empire's financial resources. These economic issues weakened the state's ability to maintain its vast territories and provide for its citizens.
 
 Simultaneously, the Tafanyan military, once a dominant force, began to encounter difficulties. The empire's borders were constantly threatened by barbarian invasions, most notably from the Huns, Vandals, and Visigoths. The Tafanyan army struggled to defend against these external threats, resulting in military defeats and territorial losses.
@@ -9,4 +15,10 @@ In TA 285, Emperor Domertyo implemented a significant reform by redistricting th
 Throughout the 4th and 5th centuries, orc, goblin and hobgoblin migrations and invasions intensified, posing a significant threat to the Seven Prefectures of the Tafanyan Empire. The Orcs sacked Tafanya in TA 410, and the Hobgoblins captured the port city of Ostia in TA 439.
 
 Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hobgoblin marauders and re-establish Tafanya in TA 451.  
+
+# Seven Prefectures
+
+The seven neighboring Tereconyan states, which became the Seven Prefectures of the Tafanyan Empire, are:
+
+- Durinholt - Home of the Hill Dwarves.  A nation built into the rolling hills and mountains, known for its agricultural prowess and extensive underground settlements.
 
