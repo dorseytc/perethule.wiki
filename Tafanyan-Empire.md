@@ -1,4 +1,9 @@
+The southern continent is Tereconya. 
+Tafanya is the Empire that rose, and fell again.   
+
+
 ## A Little Bit Of History
+
 
 
 
