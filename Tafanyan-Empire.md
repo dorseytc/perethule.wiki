@@ -8,13 +8,13 @@ Throughout the 1st and 2nd century, the Tafanyan Empire expanded its borders, an
 
 In the 3rd century TA, the Tafanyan Empire faced a series of economic challenges. Heavy taxation, rampant inflation, and a reliance on slave labor strained the empire's financial resources. These economic issues weakened the state's ability to maintain its vast territories and provide for its citizens.
 
-Simultaneously, the Tafanyan military, once a dominant force, began to encounter difficulties. The empire's borders were constantly threatened by barbarian invasions, most notably from the Huns, Vandals, and Visigoths. The Tafanyan army struggled to defend against these external threats, resulting in military defeats and territorial losses.
+Simultaneously, the Tafanyan military, once a dominant force, began to encounter difficulties. The empire's borders were constantly threatened by barbarian invasions, most notably from the Orcs, Goblins and Hobgoblins. The Tafanyan army struggled to defend against these external threats, resulting in military defeats and territorial losses.
 
 The political stability of the Tafanyan Empire also eroded during this time. Weak and ineffective emperors frequently rose to power, often facing challenges from rival claimants and civil wars. This internal strife weakened the central authority and hindered the empire's ability to respond effectively to external threats.
 
-In TA 285, Emperor Domertyo implemented a significant reform by redistricting the Tafanyan Empire.  It was divided into a capital district,   Tafanya proper, and seven prefectures roughly corresponding to the original member nations of high elves, wood elves, forest gnomes, hill dwarves, mountain dwarves, lightfoot halflings and stout halflings. While the capital district continued to thrive, the Seven Prefectures faced greater difficulties, rising nationalism, and a growing resentment toward the ruling Tafanyans.  
+In TA 285, Emperor Domertyo implemented a significant reform by redistricting the Tafanyan Empire.  It was divided into a capital district,   Tafanya, and seven prefectures roughly corresponding to the original member nations of high elves, wood elves, gnomes, hill dwarves, mountain dwarves, lightfoot halflings and stout halflings. While the capital district continued to thrive, the Seven Prefectures faced greater difficulties, rising nationalism, and a growing resentment toward the ruling Tafanyans.  
 
-Throughout the 4th and 5th centuries, orc, goblin and hobgoblin migrations and invasions intensified, posing a significant threat to the Seven Prefectures of the Tafanyan Empire. The Orcs sacked Tafanya in TA 410, and the Hobgoblins captured the port city of Ostia in TA 439.
+Throughout the 4th and 5th centuries, Orc, Goblin and Hobgoblin migrations and invasions intensified, posing a significant threat to the Seven Prefectures of the Tafanyan Empire. The Orcs sacked Tafanya in TA 410, and the Hobgoblins captured the port city of Ostia in TA 439.
 
 Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hobgoblin marauders and re-establish Tafanya in TA 451.  
 
