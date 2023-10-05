@@ -38,9 +38,21 @@ Stonefast is a fortified town situated at the border of Durinholt, guarding agai
 
 Goldvein is a prosperous mining town nestled in the foothills of the Ironspine Mountains of Durinholt. It is renowned for its rich veins of precious metals, particularly gold and silver. Miners and prospectors from far and wide travel to Goldvein in search of fortune, making it a bustling center of commerce and trade.
 
-## Stonehelm
+## Stonehelm Dominion
 
 Home of the Mountain Dwarves.  A mountainous realm renowned for its expert miners and masterful blacksmiths.
+
+### Stonehelm
+
+Stonehelm is the capital city of the Stonehelm Dominion, known for its impressive stone fortifications, grand citadel, and the seat of power for the realm.
+
+### Forgehold
+
+Forgehold is a major industrial city renowned for its masterful blacksmiths, foundries, and workshops. It is where the finest weapons, armor, and tools are crafted, playing a crucial role in supplying the Dominion's military and trade.
+
+### Gemdelve 
+
+Gemdelve is a subterranean city built deep within the Ironspine Mountains. It is known for its rich deposits of precious gemstones and minerals, and it serves as a hub for mining and gemcutting within the dominion.
 
 ## Elarya
 
