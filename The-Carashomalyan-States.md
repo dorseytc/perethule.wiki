@@ -1,1 +1,67 @@
+Carashoma is the northern continent. 
+These are the nations of Carashoma
+
 # Kemet
+
+Kemet was a super power in the Second Age.  The Kemetyan Empire spanned all of Carashoma, most of Tereconya, and parts of Gorgrath.  A detailed history of the Second Age is purposefully omitted, since this information is largely unknown to the Tereconyans of the Third Age.  
+
+The principle cities of Kemet are:
+
+### Khepri 
+
+Khepri is the bustling capital city.  It is the political, economic, and cultural heart of the realm. Khepri is known for its grand palaces, bustling markets, and a towering citadel that serves as the seat of power. It's a city of mysticism, with numerous temples dedicated to the gods and a prominent academy of arcane magic.
+
+### Ankhoris 
+
+Ankhoris is a coastal city located on the shores of the Daryan Ocean. It is a major port city and a center of trade and commerce. Ankhoris is famous for its ancient lighthouse, which not only guides ships but also serves as a beacon for the city's magical scholars. It is a hub of learning and exploration, with libraries and schools dedicated to both magic and maritime sciences.
+
+### Luxoria 
+
+Luxoria is a city nestled in the heart of the desert, surrounded by sand dunes. It is known for its awe-inspiring temples, towering obelisks, and intricate ancient pictographs that tell the stories of ancient heroes and gods. Luxoria is a pilgrimage site for those seeking to connect with the mystical past of Kemet. It's a city of history and spirituality, where ancient rituals and magical practices are still preserved.
+
+### Khemarise 
+
+Khemarise is a vital gateway city that controls access to the important Spice Road, which traverses an important passage through the Scaraborn mountains.  Caravans to northern nations originate in Khemarise.  
+
+## Eklimar
+
+Eklimar's eastern region consists of vast marshlands.  To the west, the Rubakahl Desert dominates. Southern Eklimar features rugged mountain ranges, including the Scaraborn Mountains, offering a contrast to the flat plains further north. 
+
+### Eklimarise
+
+The capital city of Eklimar.
+
+### Baskara
+
+Baskara serves as Eklimar's primary coastal city and major port. 
+
+
+### Mossulith
+
+Mossulith is a northern city known for its historical sites and ancient architecture. 
+
+
+### Erbynor
+
+Erbynor is the capital of one of Khalidar Province. It's known for its cultural diversity, and a prominent citadel.
+
+
+## Firuzad
+
+Firuzad boasts a diverse geography. The Scaraborn Mountains form its southern border.  North of that,  lush plateaus teem with greenery. To the north, vast deserts stretch under the blazing sun, while the southeast reveals a picturesque coastline along the Daryan Sea. Throughout Firuzad, ancient cities and towering citadels are buried and hidden.  Natural springs with mystical qualities dot the landscape, serving as pilgrimage sites. 
+
+### Firuzar
+
+The capital city of Firuzad.
+
+### Marqash
+
+Marqash is a major pilgrimage city and a center of religious and cultural significance.
+
+### Ishtanar
+
+Ishtanar is known for its stunning architecture, historic landmarks, and grand plazas.
+
+### Shirana
+
+Renowned for its cultural heritage, poetic traditions, and picturesque gardens, Shirana is a city of art and literature.
