@@ -12,7 +12,7 @@ Here's a brief timeline:
 | TA 125 | The Tereconyan Treaty of Commerce | Tafanya grows in economic power.  Neighboring states signed treaties of commerce with Tafanya. | 
 | TA 375 | Tafanyan Empire | Facing an existential threat from enemy hordes, the neighboring governments ratify Articles of Alliance.  |
 | TA 885 | The Seven Prefectures |  Facing growing domestic strife, and unrest in the member territories, Tafanya restructures and creates the Seven Prefectures.  |
-| TA 910 | The Sacking Of Tafanya |  The capital city of the Empire falls to Orc invaders. |
+| TA 910 | The Sacking Of Tafanyora |  The capital city of the Empire falls to Orc invaders. |
 | TA 939 | The Capture of Ostia | Hobgoblins seize the port city and decimate the sailing fleet.  |
 | TA 951 | The Reclamation | The citizens of Tafanya drive out the Orcs and Hobgoblin and reassert their sovereignty.  |
 | TA 1033 | The SST | Officially recognizing the former Seven Prefectures as separate and equal sovereign nations, Tafanya joined the Sovereign States of Tereconya.  |
