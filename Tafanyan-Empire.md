@@ -94,10 +94,61 @@ Silvershade is the bustling commercial center of Sylvanwood, where traders and m
 
 Home of the Lightfoot Halflings.  A pastoral and idyllic land where halflings enjoy the simple life.
 
+Here are three key towns in Brightonshire:
+
+### Hollowbrook
+
+Hollowbrook serves as the political center of Brightonshire, where the nation's leadership resides and administrative functions are carried out. It is known for its picturesque town hall and council chambers nestled along the tranquil banks of the Brightbrook River.
+
+### Meadowcross
+
+Meadowcross is the commercial hub of Brightonshire, where merchants, traders, and farmers converge to exchange goods and produce. The town boasts vibrant markets, trade guilds, and merchant stalls, making it a thriving economic center in the heart of the halfling nation.
+
+### Greenfield
+
+Greenfield is an agricultural town surrounded by fertile farmlands and known for its bountiful harvests. It supplies Brightonshire with an abundance of crops, dairy products, and other agricultural goods. The rolling fields and orchards surrounding the city are a testament to the halflings' skill in cultivating the land.
+
 ## Aleheartshire (Prefecture)
 
 Home of the Stout Halflings.  A rugged realm known for its robust ales, hearty cuisine, and a population characterized by resilience in the face of adversity.
 
+These are four key population centers in Aleheartshire:
+
+### Barleybrook (City)
+
+Barleybrook serves as the political center of Aleheartshire, housing the nation's governing offices and leadership. It is known for its cozy town hall and council chambers, where important decisions for the stout halfling nation are made.
+
+### Stoutsville (City)
+
+Stoutsville is the bustling commercial hub of Aleheartshire, where merchants, traders, and brewers come together to trade goods and enjoy the finest ales produced in the nation. The city is renowned for its lively markets and well-stocked alehouses.
+
+### Tillridge (City)
+
+Tillridge is an agricultural town that supplies Aleheartshire with an abundance of crops, grains, and agricultural products. 
+
+### Portmug (City)
+
+Portmug is the bustling port city of Aleheartshire, situated along the coast of the Daryan Ocean. It serves as a vital trade link for the nation, where goods are imported and exported through its harbors. The city's waterfront is lined with docks, warehouses, and bustling markets.
+
 ##  Glimmerwood (Prefecture)
 
 Home of the forest gnomes.  A mystical and secretive forest nation inhabited by clever and inventive gnomes who harmonize with the natural world.  
+
+Here are four key settlements in Glimmerwood:
+
+### Luminara (City)
+
+Luminara remains the political heart of Glimmerwood, where the governance of the gnome nation takes place. The city is known for its gem-encrusted Council Hall, and the official residences of the Council Of Five.  
+
+### Toodle (City)
+
+Toodle is the commercial heart of Glimmerwood, bustling with trade and economic activity. Gnome craftsmanship is renown throughout Tereconya.  The marketplaces here are sought out for their unique mix of gnome-crafted items, textiles, and gems.  
+
+### Gemspark (City)
+
+Gemspark is renowned for its rich deposits of precious gemstones and minerals.  It is home to powerful and wealthy gnomish mining companies.  Additionally, Gemspark has historically drawn young, idealistic gnomes who romanticize the mining lifestyle and who dream of striking it rich in the mines.  
+
+### Artifex (City)
+
+Artifex is a manufacturing city where skilled gnome artisans and inventors craft intricate gadgets, magical artifacts, and wondrous contraptions. It stands as a testament to the gnomes inventive genius and craftsmanship.  Artifexian wristwatches, music boxes, or compasses are considered among the finest available anywhere. 
+
