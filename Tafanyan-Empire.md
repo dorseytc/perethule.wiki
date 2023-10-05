@@ -6,6 +6,8 @@ Here's a brief timeline of the Third Age.  The Third Age began with the founding
  
 
 Here's a brief timeline:  
+| Year | Event | Description | 
+| --- | --- | --- | 
 | TA 0 | The founding of Tafanya  |  Known as the birthplace of democracy |
 | TA 125 | The Tereconyan Treaty of Commerce | Tafanya grows in economic power.  Neighboring states signed treaties of commerce with Tafanya. | 
 | TA 375 | Tafanyan Empire | Facing an existential threat from enemy hordes, the neighboring governments ratify Articles of Alliance.  |
