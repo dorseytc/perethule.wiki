@@ -24,6 +24,20 @@ The seven neighboring Tereconyan states, which became the Seven Prefectures of t
 
 Home of the Hill Dwarves.  A nation built into the rolling hills and mountains, known for its agricultural prowess and extensive underground settlements.
 
+The three principle cities in Durinholt are:
+
+### Ironhold 
+
+Ironhold is the bustling capital city of Durinholt, nestled deep within the rolling hills. It is known for its impressive forges and blacksmiths who produce some of the finest weapons and armor in the land. The city is also the political and cultural heart of the nation, with a grand dwarven palace at its center.
+
+### Stonefast
+
+Stonefast is a fortified town situated at the border of Durinholt, guarding against external threats. It is strategically located near a mountain pass and serves as a crucial defense point for the nation. The town's stout walls and skilled defenders make it a key military stronghold.
+
+### Goldvein
+
+Goldvein is a prosperous mining town nestled in the foothills of the Ironspine Mountains of Durinholt. It is renowned for its rich veins of precious metals, particularly gold and silver. Miners and prospectors from far and wide travel to Goldvein in search of fortune, making it a bustling center of commerce and trade.
+
 ## Stonehelm
 
 Home of the Mountain Dwarves.  A mountainous realm renowned for its expert miners and masterful blacksmiths.
