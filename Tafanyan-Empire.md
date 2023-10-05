@@ -132,7 +132,7 @@ Portmug is the bustling port city of Aleheartshire, situated along the coast of 
 
 ##  Glimmerwood (Prefecture)
 
-Home of the forest gnomes.  A mystical and secretive forest nation inhabited by clever and inventive gnomes who harmonize with the natural world.  
+Home of  forest and rock gnomes.  A mystical and secretive forest nation inhabited by clever and inventive gnomes who harmonize with the natural world.  
 
 Here are four key settlements in Glimmerwood:
 
@@ -151,4 +151,22 @@ Gemspark is renowned for its rich deposits of precious gemstones and minerals.  
 ### Artifex (City)
 
 Artifex is a manufacturing city where skilled gnome artisans and inventors craft intricate gadgets, magical artifacts, and wondrous contraptions. It stands as a testament to the gnomes inventive genius and craftsmanship.  Artifexian wristwatches, music boxes, or compasses are considered among the finest available anywhere. 
+
+# The Hinterlands (Geographical Region)
+
+South of Tafanya and the Seven Prefectures lie nations which never, or only briefly found themselves joined with the Tafanyan Empire.  
+
+## Gneisteheim (Nation)
+
+Gneisteheim is a hidden realm nestled beneath the earth's surface, where reclusive mountain dwarves and rock gnomes have forged a harmonious and industrious society. Carved deep within the heart of the Cragfeld Mountains, this subterranean kingdom is a testament to their craftsmanship, stubborn resilience, and innovative spirit.
+
+Little is known about the Gneistheim society.  Visitors are not welcome there, and the few natives who have ventured out into nearby nations of Stonehelm and Glimmerwood are stereotypically tight-lipped about their homeland.  
+
+### Cogspring (City)
+
+THe name of the capital of Gneisteheim is Cogspring.  Its location, size, and key features are unknown.  
+
+## Nemetorya (Nation)
+
+Nemetorya is a land characterized by a patchwork of independent human tribes, each with its own tribal leaders and customs. These tribes are known for a strong warrior ethos.  Raiding and warfare are common.  In 199 TA, the Nemetoryans briefly stopped their otherwise incessant territorial disputes to expel the invading Tafanyan army and reassert their sovereignty.  They have remained apart from Tafanya and retained their independence ever since.  
 
