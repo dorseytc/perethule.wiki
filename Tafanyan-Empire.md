@@ -16,6 +16,7 @@ Here's a brief timeline:
 | TA 939 | The Capture of Ostia | Hobgoblins seize the port city and decimate the sailing fleet.  |
 | TA 951 | The Reclamation | The citizens of Tafanya drive out the Orcs and Hobgoblin and reassert their sovereignty.  |
 | TA 1033 | The SST | Officially recognizing the former Seven Prefectures as separate and equal sovereign nations, Tafanya joined the Sovereign States of Tereconya.  |
+| TA 1317 | Present Day | Our adventure takes place. |
 
  More details about the [history of Tafanya](https://github.com/dorseytc/perethule/wiki/Tafanyan-History) are also available.  
 
