@@ -160,7 +160,7 @@ South of Tafanya and the Seven Prefectures lie nations which never, or only brie
 
 Gneisteheim is a hidden realm nestled beneath the earth's surface, where reclusive mountain dwarves and rock gnomes have forged a harmonious and industrious society. Carved deep within the heart of the Cragfeld Mountains, this subterranean kingdom is a testament to their craftsmanship, stubborn resilience, and innovative spirit.
 
-Little is known about the Gneistheim society.  Visitors are not welcome there, and the few natives who have ventured out into nearby nations of [Stonehelm](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire#stonehelm-dominion-prefecture) and Glimmerwood are stereotypically tight-lipped about their homeland.  
+Little is known about the Gneistheim society.  Visitors are not welcome there, and the few natives who have ventured out into nearby nations of [Stonehelm](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire#stonehelm-dominion-prefecture) and [Glimmerwood](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire#glimmerwood-prefecture) are stereotypically tight-lipped about their homeland.  
 
 ### Cogspring (City)
 
