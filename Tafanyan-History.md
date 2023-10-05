@@ -1,6 +1,10 @@
+## Founding Tafanya
+
 The Third Age, henceforth abbreviated TA, began with the founding of the city of Tafanya. This is considered the birthplace of democracy. The early settlers established a democratic republic form of government. A Senate made laws. A Prefect served as leader. A court system was established. Tafanya flourished, and expanded its borders. Eventually Tafanya subjugated its neighbors, signing treaties with them, adding them to its growing alliance of regional states.
 
 For nearly 400 years Tafanya grew in economic and military power.  Treaties Of Commerce were signed with the neighboring Tereconyan States, and a period of peace and prosperity were enjoyed by the southern nations.  
+
+## Empire
 
 In TA 375, facing existential threat from marauding orc and hobgoblin hordes, Prefect Malinya established a military presence in Tafanya's neighbor states, in order to provide protection to its economic interests in those states. Fearing the barbaric threats from outside, and wishing to preserve peace and prosperity to which they had grown accustomed, the governments of these neighbor states ratified the Articles Of Alliance. This is widely considered to be the foundation of the Tafanyan Empire, with Prefect Malinya assuming the title of Emperor.
 
@@ -12,11 +16,15 @@ Simultaneously, the Tafanyan military, once a dominant force, began to encounter
 
 The political stability of the Tafanyan Empire also eroded during this time. Weak and ineffective emperors frequently rose to power, often facing challenges from rival claimants and civil wars. This internal strife weakened the central authority and hindered the empire's ability to respond effectively to external threats.
 
+## The Fall Of Tafanya
+
 In TA 885, Emperor Domertyo implemented a significant reform by redistricting the Tafanyan Empire. It was divided into a capital district, Tafanya, and seven prefectures roughly corresponding to the original member nations of high elves, wood elves, gnomes, hill dwarves, mountain dwarves, lightfoot halflings and stout halflings. While the capital district continued to thrive, the Seven Prefectures faced greater difficulties, rising nationalism, and a growing resentment toward the ruling Tafanyans.
 
 Throughout the 9th and 10th centuries, Orc, Goblin and Hobgoblin migrations and invasions intensified, posing a significant threat to the Seven Prefectures of the Tafanyan Empire. The Orcs sacked Tafanya in TA 910, and the Hobgoblins captured the port city of Ostia in TA 939.
 
 Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hobgoblin marauders and re-establish Tafanya in TA 951.
+
+## The SST
 
 Thereafter, the Tafanyan Empire ceased to exist in the technical sense. (Tafanyans might, out of pride, argue that the Empire has "evolved".) Tafanya is now a member of the SST, the Sovereign States Of Tereconya, along with the now independent Seven Prefectures. The alliance may resemble the old empire in composition, but since the Seven Prefectures have gained their independence, they are no longer subservient to the Emperor and no longer a part of any Empire.
 
