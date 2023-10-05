@@ -1,6 +1,8 @@
 # A Little Bit Of History
 
-The Third Age, henceforth abbreviated TA, began with the founding of the city of Tafanya.  This is considered the birthplace of democracy.  The early settlers established a democratic republic form of government.  A Senate made laws.  A Prefect served as leader.  A court system was established.  Tafanya flourished, and expanded its borders.  Eventually Tafanya subjugated its neighbors, signing treaties with them, adding them to its growing alliance of regional states.  In TA 75, facing existential threat from marauding orc and hobgoblin hordes, Prefect Malinya established a military presence in Tafanya's neighbor states, in order to provide protection to its economic interests in those states.  The following year, the governments of these neighbor states ratified joining with Tafanya.  This is widely considered to be the foundation of the Tafanyan Empire, with Prefect Malinya assuming the title of Emperor. 
+The Third Age, henceforth abbreviated TA, began with the founding of the city of Tafanya.  This is considered the birthplace of democracy.  The early settlers established a democratic republic form of government.  A Senate made laws.  A Prefect served as leader.  A court system was established.  Tafanya flourished, and expanded its borders.  Eventually Tafanya subjugated its neighbors, signing treaties with them, adding them to its growing alliance of regional states.  
+
+In TA 75, facing existential threat from marauding orc and hobgoblin hordes, Prefect Malinya established a military presence in Tafanya's neighbor states, in order to provide protection to its economic interests in those states.  The following year, the governments of these neighbor states ratified the alliance with Tafanya.  This is widely considered to be the foundation of the Tafanyan Empire, with Prefect Malinya assuming the title of Emperor. 
 
 Throughout the 1st and 2nd century, the Tafanyan Empire expanded its borders, and lined its coffers.  It was an era of peace and prosperity.  
 
@@ -15,6 +17,24 @@ In TA 285, Emperor Domertyo implemented a significant reform by redistricting th
 Throughout the 4th and 5th centuries, orc, goblin and hobgoblin migrations and invasions intensified, posing a significant threat to the Seven Prefectures of the Tafanyan Empire. The Orcs sacked Tafanya in TA 410, and the Hobgoblins captured the port city of Ostia in TA 439.
 
 Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hobgoblin marauders and re-establish Tafanya in TA 451.  
+
+## Tafanya (Nation)
+
+### Tafanyora (Capital City)
+
+Tafanyora is the heart of the Tafanyan Empire, where the imperial palace and government are located. It serves as the political, administrative, and cultural center of the empire, showcasing grand architecture, bustling markets, and the seat of imperial power.
+
+### Ostia (City)
+
+Ostia is a bustling port city, strategically positioned on the coast of the Daryan Ocean. It handles maritime trade, connecting the Tafanyan Empire to distant lands and fostering economic growth. The harbor is always bustling with ships and trade activities.
+
+### Mediolanthum (City)
+
+Mediolanthum is a vibrant center of commerce and trade. Its streets are lined with markets, merchant guilds, and trading houses, making it a hub for economic activity. Merchants from across the empire converge here to conduct business.
+
+### Ravenna (City)
+
+Ravenna is renowned for its fertile lands and extensive agricultural activities. Fields of crops stretch as far as the eye can see, providing a bountiful harvest that sustains the empire. The city is surrounded by farms, orchards, and vineyards, making it an essential source of food production.
 
 # Seven Prefectures
 
