@@ -10,7 +10,7 @@ You are not in the Forgotten Realms.  You're not in Eberron.  No one has heard o
 The southern continent is Tereconya, and is home to the [Tarafanya](https://github.com/dorseytc/perethule/wiki/Lore#tafanyan-empire), and the Seven Prefectures.  
 The northern continent is 
 
-### Tafanyan Empire
+### The Continent Of Tereconya
 
 The southern continent of Tareconya is home to present day Tafanya.  It's also home to the Tereconyan States, the seven former prefectures of the [Tafanyan Empire](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire)
 
