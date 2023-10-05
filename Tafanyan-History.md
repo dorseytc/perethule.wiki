@@ -20,7 +20,7 @@ The political stability of the Tafanyan Empire also eroded during this time. Wea
 
 In TA 885, Emperor Domertyo implemented a significant reform by redistricting the Tafanyan Empire. It was divided into a capital district, Tafanya, and seven prefectures roughly corresponding to the original member nations of high elves, wood elves, gnomes, hill dwarves, mountain dwarves, lightfoot halflings and stout halflings. While the capital district continued to thrive, the Seven Prefectures faced greater difficulties, rising nationalism, and a growing resentment toward the ruling Tafanyans.
 
-Throughout the 9th and 10th centuries, Orc, Goblin and Hobgoblin migrations and invasions intensified, posing a significant threat to the Seven Prefectures of the Tafanyan Empire. The Orcs sacked Tafanya in TA 910, and the Hobgoblins captured the port city of Ostia in TA 939.
+Throughout the 9th and 10th centuries, Orc, Goblin and Hobgoblin migrations and invasions intensified, posing a significant threat to the Seven Prefectures of the Tafanyan Empire. The Orcs sacked Tafanyora in TA 910, and the Hobgoblins captured the port city of Ostia in TA 939.
 
 Emperor Alghartya rallied the citizens of Tafanya to drive out their Orc and Hobgoblin marauders and re-establish Tafanya in TA 951.
 
