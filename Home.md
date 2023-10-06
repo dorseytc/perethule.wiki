@@ -13,3 +13,6 @@ Welcome to the Perethule home page!  Necessary information for at least one camp
 [Lore](https://github.com/dorseytc/perethule/wiki/Lore)
  - Read this to help identify your back story and country of origin.  
  - It contains information about the world
+
+[Story Hook](https://github.com/dorseytc/perethule/wiki/Story-Hook)
+ - Here's where our story begins
