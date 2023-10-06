@@ -20,7 +20,7 @@ The adventure is written for the player who would generally agree with the follo
 * If things go poorly, I may need to roll up a new character.  And that's okay.
 
 
-## What If You're Uncomfortable
+## What if you're uncomfortable
 
 Let me know, please.  Speak to me directly, send me a message via discord or Facebook messenger.
 
