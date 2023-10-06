@@ -3,10 +3,13 @@ Welcome to the Perethule home page!  Necessary information for at least one camp
 `Pronounced:  PAIR-a-THOO-lee`
 
 [Player Info](https://github.com/dorseytc/perethule/wiki/The-DM-is-not-trying-to-kill-me)
- - high level guidelines
+ - Read this first!
+ - It contains high level guidelines for players
 
 [Character Creation](https://github.com/dorseytc/perethule/wiki/Characters)
-- source books, races, alignments, etc.
+- Consult this before creating your character
+- It identifies source books, races, alignments, religion, etc.  
 
 [Lore](https://github.com/dorseytc/perethule/wiki/Lore)
- - information about the world
+ - Read this to help identify your back story and country of origin.  
+ - It contains information about the world
