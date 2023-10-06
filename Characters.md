@@ -16,7 +16,13 @@ Use the starting array of ability scores:  15, 14, 13, 12, 10, 8.
 
 # Alignment
 
-Your character may not be evil. 
+Your character may not be evil. You must choose an alignment.
+
+# Religion
+
+Consult the article on [Religions](https://github.com/dorseytc/perethule/wiki/Religions) and think about what deity your character might follow.  Also, think about whether they're a devout follower, or better described as casual or nominal.  Being an atheist or agnostic is also possible.  
+
+That's not an exhaustive list, so if you have something else in mind for your character, please consult with your DM.  
 
 # Attributes
 
