@@ -71,7 +71,7 @@ Renowned for its cultural heritage, poetic traditions, and picturesque gardens, 
 
 Krellik exerts its dominance as the paramount political and economic power in the region. Nestled along the coast, it boasts a sprawling and strategically located seaport, which serves as a bustling hub for trade, commerce, and naval activities.
 
-Krellik is governed as a Theocracy.  The leader is the Supreme Krelha, believed to be divinely ordained and infallible.   guide Krellik with unwavering conviction and a sense of divine purpose. The nation's religion, deeply rooted in its history and culture, permeates every aspect of life, from politics to daily rituals.
+Krellik is governed as a Theocracy.  The leader is the Supreme Krelha, believed to be divinely ordained and infallible.  The Supreme Krelha guides Krellik with unwavering conviction and a sense of divine purpose. The nation's religion, deeply rooted in its history and culture, permeates every aspect of life, from politics to daily rituals.
 
 Krellik's tradition has long been marked by an air of reserved exclusivity, with the nation historically showing reluctance to welcome outsiders. The citizens of Krellik hold their cultural and religious heritage in high regard, often viewing foreign influences with suspicion. This has led to a certain level of isolationism, as Krellik seeks to preserve its unique identity and values.
 
