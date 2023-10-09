@@ -25,7 +25,7 @@ Khemarise is a vital gateway city that controls access to the important Spice Ro
 
 # Eklimar (Nation)
 
-Eklimar's eastern region consists of vast marshlands.  To the west, the Rubakahl Desert dominates. Southern Eklimar features rugged mountain ranges, including the Scaraborn Mountains, offering a contrast to the flat plains further north. 
+Eklimar's eastern region consists of vast marshlands.  To the east, the Rubakahl Desert dominates. Southern Eklimar features rugged mountain ranges, including the Scaraborn Mountains, offering a contrast to the flat plains further north. 
 
 ### Eklimarise (City)
 
