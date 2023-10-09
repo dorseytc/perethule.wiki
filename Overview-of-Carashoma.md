@@ -78,3 +78,22 @@ Krellik's tradition has long been marked by an air of reserved exclusivity, with
 Within its borders, Krellik boasts a society known for its disciplined adherence to religious doctrine and a strong sense of community. The nation is renowned for its impressive architectural marvels, with grand temples and religious sanctuaries dominating the landscape. These structures stand as a testament to Krellik's unwavering devotion to its faith.
 
 The nation's economy thrives on its maritime activities, including trade, fishing, and naval power projection. The seaport serves as a vital link in international trade routes, enriching Krellik's coffers and contributing to its formidable influence in the region.
+
+The major cities in Krellik are:
+
+### Darvandar (City)
+
+Darvandar is the capital city of Krellik, a majestic gateway to the kingdom. 
+
+### Charak (City)
+
+Charak is the Krellik's main port.  
+
+### Bashahar (City)
+
+Bashahar is the commercial center of Krellik.
+
+
+### Ardalsar (City)
+
+Ardalsar is a city of deep spiritual significance in Krellik, known for its lush, sacred gardens and tranquil places of worship. Pilgrims and seekers of wisdom journey from all over Carashoma to visit the serene gardens and shrines within the city.  
