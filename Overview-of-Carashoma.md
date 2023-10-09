@@ -48,7 +48,7 @@ Erbynor is the capital of one of Khalidar Province. It's known for its cultural 
 
 # Firuzad (Nation)
 
-Firuzad boasts a diverse geography. The Scaraborn Mountains form its southern border.  North of that,  lush plateaus teem with greenery. To the north, vast deserts stretch under the blazing sun, while the southeast reveals a picturesque coastline along the Daryan Sea. Throughout Firuzad, ancient cities and towering citadels are buried and hidden.  Natural springs with mystical qualities dot the landscape, serving as pilgrimage sites. 
+Firuzad boasts a diverse geography. The Scaraborn Mountains form its southern border.  North of that,  lush plateaus teem with greenery. To the north, vast deserts stretch under the blazing sun, while the southwest reveals a picturesque coastline along the Daryan Sea. Throughout Firuzad, ancient cities and towering citadels are buried and hidden.  Natural springs with mystical qualities dot the landscape, serving as pilgrimage sites. 
 
 ### Firuzar (City)
 
