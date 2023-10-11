@@ -21,7 +21,7 @@ The southern continent of Tareconya is home to present day Tafanya.  It's also h
 
 ### The Continent Of Carashoma
 
-The northern continent of Carashoma is home to the Kingdom of Krallik.  
+The northern continent of Carashoma is home to the Kingdoms of Krallik, Kemet, Eklimar and Firuzad.   
 
 ### The Continent of Gorgrath
 
