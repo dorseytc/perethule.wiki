@@ -4,7 +4,7 @@
 
 # About the world
 
-You are not in the Forgotten Realms.  You're not in Eberron.  No one has heard of Baldur's Gate, Sword Coast, or Waterdeep.   
+You are not in the Forgotten Realms.  You're not in Eberron.  No one here has heard of Baldur's Gate, Sword Coast, or Waterdeep.   
 
 
 ![Galendria - Western Hemisphere_](https://github.com/dorseytc/perethule/assets/22901430/89edb964-b9bc-4fb5-a8d8-97de26de0deb)
