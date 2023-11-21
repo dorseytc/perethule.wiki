@@ -17,7 +17,7 @@ The eastern continent is Gorgrath.
 
 ### The Continent Of Tereconya
 
-The southern continent of Tareconya is home to present day Tafanya.  It's also home to the Tereconyan states, the seven former prefectures of the [Tafanyan Empire](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire).  It's also home to [The Hinterlands](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire#the-hinterlands-geographical-region)
+The southern continent of Tareconya is home to present day Tafanya.  It's also home to the Tereconyan states, the seven former prefectures of the [Tafanyan Empire](https://github.com/dorseytc/perethule/wiki/Overview-of-Tereconya#a-little-bit-of-history).  It's also home to [The Hinterlands](https://github.com/dorseytc/perethule/wiki/Tafanyan-Empire#the-hinterlands-geographical-region)
 
 ### The Continent Of Carashoma
 
