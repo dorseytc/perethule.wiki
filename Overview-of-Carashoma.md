@@ -1,6 +1,8 @@
 Carashoma is the northern continent.  Most natives of the southern continent of Tereconya know very little about Carashoma. 
 
 
+![Carashoma_Borders_Web](https://github.com/dorseytc/perethule/assets/22901430/407b4bc1-fb15-4915-98a3-7983cdafa630)
+
 ## Facts
 
 These items are taught in school, or have been published in the	newspapers.  Any literate member of Tereconyan society would be aware of this information.
@@ -17,7 +19,6 @@ These items are taught in school, or have been published in the	newspapers.  Any
 Natives of Tereconya, literate or otherwise, will have also heard the following rumors from unofficial sources:
 
 * In Carashoma, people who worship gods other than Dak
-![Carashoma_Borders_Web](https://github.com/dorseytc/perethule/assets/22901430/407b4bc1-fb15-4915-98a3-7983cdafa630)
 aroth are persecuted and killed for their beliefs.  
 * In the cities of Carashoma, the blood of unbelievers runs like a river down the streets.  
 * Carashoma is covered in sand. 
